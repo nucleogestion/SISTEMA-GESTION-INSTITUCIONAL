@@ -1,6 +1,6 @@
 /* DCFyCCCO · service worker: la app abre rápido y sin internet.
    Al publicar una versión nueva, cambiá VERSION para que todos la reciban. */
-const VERSION = 'dcfyccco-1.0.2';
+const VERSION = 'dcfyccco-1.0.3';
 const BASE = ['./', './index.html', './manifest.webmanifest', './icono-192.png', './icono-512.png',
               './icono-maskable-192.png', './icono-maskable-512.png', './apple-touch-icon.png', './favicon.png'];
 self.addEventListener('install', e => {
